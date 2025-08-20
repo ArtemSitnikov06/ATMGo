@@ -1,0 +1,16 @@
+﻿version: '3.8'
+
+services:
+  postgres:
+    image: postgres:15
+    container_name: fullatm_postgres
+    restart: always
+    environment:
+      POSTGRES_USER: atm_user
+      POSTGRES_PASSWORD: atm_pass
+      POSTGRES_DB: atm_db
+    ports:
+      - "5432:5432"
+
+
+
